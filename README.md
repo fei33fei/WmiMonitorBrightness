@@ -16,13 +16,17 @@
 
 **方式一（推荐）：Releases 下载**
 
-打开 [Releases 页面](https://github.com/fei33fei/WmiMonitorBrightness/releases)，下载最新版本的 `亮度调节器.exe`。
+打开 [Releases 页面](https://github.com/fei33fei/WmiMonitorBrightness/releases)，下载最新版本的 `WmiMonitorBrightness.exe`。
 
-**方式二：直接下载仓库文件**
+直链：[v1.0.0 · WmiMonitorBrightness.exe](https://github.com/fei33fei/WmiMonitorBrightness/releases/download/v1.0.0/WmiMonitorBrightness.exe)
+
+**方式二：直接下载仓库里的 exe**
 
 [点击下载 亮度调节器.exe](https://github.com/fei33fei/WmiMonitorBrightness/raw/refs/heads/main/%E4%BA%AE%E5%BA%A6%E8%B0%83%E8%8A%82%E5%99%A8.exe)
 
-下载后双击 `亮度调节器.exe` 即可运行。若 Windows 弹出「Windows 已保护你的电脑 / 未知发布者」，点「更多信息」→「仍要运行」。
+两种方式拿到的是同一个程序，文件内容一致。
+
+下载后双击运行即可。若 Windows 弹出「Windows 已保护你的电脑 / 未知发布者」，点「更多信息」→「仍要运行」。
 
 ## 运行环境
 
@@ -45,7 +49,7 @@ powershell -ExecutionPolicy Bypass -File tools\build.ps1
 | 文件 | 说明 |
 | --- | --- |
 | `亮度调节器.cs` | 全部源码，WinForms + WMI，单文件无依赖 |
-| `亮度调节器.exe` | 编译好的成品，已嵌入图标 |
+| `亮度调节器.exe` | 编译好的成品，已嵌入图标，与 Releases 附件内容一致 |
 | `亮度图标.jpg` | 原始图标位图 |
 | `亮度图标.ico` | 多尺寸图标，嵌入 exe 使用 |
 | `tools/` | 图标生成与编译脚本 |
